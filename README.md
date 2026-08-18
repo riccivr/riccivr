@@ -1,4 +1,4 @@
-### Hi, I'm Ric
+### Ric here
 
 Cloud & Full-Stack Engineer at **Enroly**
 
