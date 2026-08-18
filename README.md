@@ -1,4 +1,4 @@
-### Ric here
+### ric here
 
 Cloud & Full-Stack Engineer at **Enroly**
 
