@@ -1,5 +1,7 @@
-### Hi, I'm Ricardo 👋
+### Hi, I'm Ric
 
-- ☁️ **Cloud Engineer** at **Enroly**
-- 🛠️ Working with **AWS**, **CDK**, **TypeScript**, **Python**, and **Rust**
-- 🔌 Embedded Systems & IoT enthusiast in my spare time
+Cloud & Full-Stack Engineer at **Enroly**
+
+`AWS` · `AWS CDK` · `TypeScript` · `Python` · `Rust`
+
+Designing resilient cloud architectures and scalable systems. Embedded systems & IoT enthusiast in my spare time.
